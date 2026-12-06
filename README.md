@@ -28,9 +28,7 @@ shunned by mulle-objc coding. And it links compatibility runtime functions.
 
 |   Requirement         | Release Version  | Description
 |-----------------------|------------------|---------------
-| [MulleFoundation](https://github.com/MulleFoundation/MulleFoundation) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/MulleFoundation.svg) [![Build Status](https://github.com/MulleFoundation/MulleFoundation/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/MulleFoundation/actions/workflows/mulle-sde-ci.yml) | 🧱 MulleFoundation amalgamates Foundations projects
 | [MulleWebFoundation](https://github.com/MulleWeb/MulleWebFoundation) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleWeb/MulleWebFoundation.svg) [![Build Status](https://github.com/MulleWeb/MulleWebFoundation/workflows/CI/badge.svg?branch=release)](https://github.com/MulleWeb/MulleWebFoundation/actions/workflows/mulle-sde-ci.yml) | 🛸 MulleWebFoundation does something
-| [mulle-objc-compat](https://github.com/mulle-objc/mulle-objc-compat) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/mulle-objc/mulle-objc-compat.svg) [![Build Status](https://github.com/mulle-objc/mulle-objc-compat/workflows/CI/badge.svg?branch=release)](https://github.com/mulle-objc/mulle-objc-compat/actions/workflows/mulle-sde-ci.yml) | 🍏 Compatibility layer with Apple Objective-C runtime functions
 | [objc-compat](https://github.com/MulleFoundation/objc-compat) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/objc-compat.svg) [![Build Status](https://github.com/MulleFoundation/objc-compat/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/objc-compat/actions/workflows/mulle-sde-ci.yml) | 🔗 Glue for Objective-C code to support different Foundations
 | [mulle-objc-tools](https://github.com/mulle-objc/mulle-objc-tools) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/mulle-objc/mulle-objc-tools.svg) [![Build Status](https://github.com/mulle-objc/mulle-objc-tools/workflows/CI/badge.svg?branch=release)](https://github.com/mulle-objc/mulle-objc-tools/actions/workflows/mulle-sde-ci.yml) | 📒 Lists mulle-objc runtime information contained in executables.
 
@@ -40,7 +38,7 @@ shunned by mulle-objc coding. And it links compatibility runtime functions.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add Foundation to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add Foundation to your project:
 
 ``` sh
 mulle-sde add github:MulleFoundation/Foundation
@@ -48,7 +46,7 @@ mulle-sde add github:MulleFoundation/Foundation
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install Foundation and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install Foundation and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
@@ -61,9 +59,7 @@ Install the requirements:
 
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
-| [MulleFoundation](https://github.com/MulleFoundation/MulleFoundation)             | 🧱 MulleFoundation amalgamates Foundations projects
 | [MulleWebFoundation](https://github.com/MulleWeb/MulleWebFoundation)             | 🛸 MulleWebFoundation does something
-| [mulle-objc-compat](https://github.com/mulle-objc/mulle-objc-compat)             | 🍏 Compatibility layer with Apple Objective-C runtime functions
 | [objc-compat](https://github.com/MulleFoundation/objc-compat)             | 🔗 Glue for Objective-C code to support different Foundations
 | [mulle-objc-tools](https://github.com/mulle-objc/mulle-objc-tools)             | 📒 Lists mulle-objc runtime information contained in executables.
 

@@ -14,28 +14,12 @@
    dependencies =
    (
       {
-         description="🧱 MulleFoundation amalgamates Foundations projects";
-         domain="github";
-         name="MulleFoundation";
-         repo="MulleFoundation";
-         url="https://github.com/MulleFoundation/MulleFoundation";
-         user="MulleFoundation";
-      },
-      {
          description="🛸 MulleWebFoundation does something";
          domain="github";
          name="MulleWebFoundation";
          repo="MulleWebFoundation";
          url="https://github.com/MulleWeb/MulleWebFoundation";
          user="MulleWeb";
-      },
-      {
-         description="🍏 Compatibility layer with Apple Objective-C runtime functions";
-         domain="github";
-         name="mulle-objc-compat";
-         repo="mulle-objc-compat";
-         url="https://github.com/mulle-objc/mulle-objc-compat";
-         user="mulle-objc";
       },
       {
          description="🔗 Glue for Objective-C code to support different Foundations";

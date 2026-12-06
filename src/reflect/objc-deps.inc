@@ -1,4 +1,3 @@
-      { @selector( MulleObjCDeps), @selector( MulleFoundation) },      // 3c20656f;MulleObjCDeps;46ed3b36;MulleFoundation
       { @selector( MulleObjCDeps), @selector( MulleWebFoundation) },      // 3c20656f;MulleObjCDeps;1bc28b1e;MulleWebFoundation
       { @selector( MulleDynamicObject), @selector( NSMutableCopying) },      // d9918780;MulleDynamicObject;4aa86031;NSMutableCopying
       { @selector( MulleObject), @selector( NSMutableCopying) },      // a4b69f59;MulleObject;4aa86031;NSMutableCopying
