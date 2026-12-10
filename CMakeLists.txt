@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( Foundation VERSION 0.23.5 LANGUAGES C)
+project( Foundation VERSION 0.23.6 LANGUAGES C)
 
 
 #

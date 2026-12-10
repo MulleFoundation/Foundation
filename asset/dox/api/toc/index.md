@@ -81,7 +81,7 @@ plus version information.
 **Version macros / inline functions (copied verbatim):**
 
 ```c
-#define FOUNDATION_VERSION  ((0UL << 20) | (23 << 8) | 5)
+#define FOUNDATION_VERSION  ((0UL << 20) | (23 << 8) | 6)
 
 static inline unsigned int   Foundation_get_version_major( void)
 {
@@ -106,15 +106,14 @@ FOUNDATION_GLOBAL
 uint32_t   Foundation_get_version( void);
 ```
 
-- Returns the packed version number (`FOUNDATION_VERSION`, here 0.23.5).
+- Returns the packed version number (`FOUNDATION_VERSION`, here 0.23.6).
 
 **What `#import "Foundation.h"` pulls in:**
 
 1. `import.h` → `_Foundation-import.h`, which imports:
-   - `<MulleFoundation/MulleFoundation.h>` (required).
-   - `<MulleWebFoundation/MulleWebFoundation.h>`.
+   - `<MulleWebFoundation/MulleWebFoundation.h>` (which itself imports
+     `<MulleFoundation/MulleFoundation.h>`).
    - `_Foundation-include.h` (if present), which includes
-     `<mulle-objc-compat/mulle-objc-compat.h>` and
      `<objc-compat/objc-compat.h>`.
 2. `NSMutableCopying.h`.
 3. `_Foundation-versioncheck.h` if it exists (guarded by `__has_include`).
@@ -333,7 +332,7 @@ static inline id   MulleObjectCopy( id object, NSUInteger extraBytes)
   `NSKeyedArchiver`, `NSUUID` or similar Apple-only classes exist) is
   determined by the dependencies, not by these headers.
 - **Use `Foundation_get_version*()` for feature gating** — `FOUNDATION_VERSION`
-  is the packed `major, minor, patch` value (0.23.5 here) and the inline
+  is the packed `major, minor, patch` value (0.23.6 here) and the inline
   accessors unpack it.
 
 ### Common Pitfalls

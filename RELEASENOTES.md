@@ -1,3 +1,12 @@
+### 0.23.6
+
+
+
+
+* Foundation no longer imports the MulleFoundation or mulle-objc-compat headers
+* reduced the dependency set to MulleWebFoundation and objc-compat
+* removed the matching link-time dependency checks and Objective-C dep entries
+
 ### 0.23.5
 
 
